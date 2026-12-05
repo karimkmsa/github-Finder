@@ -1,5 +1,7 @@
 # GitFinder
 
+**Live demo:** [githubfinder-dun.vercel.app](https://githubfinder-dun.vercel.app/)
+
 A GitHub profile finder built with **React + Vite + Tailwind CSS v4**, powered by the public GitHub REST API.
 
 ## Features
